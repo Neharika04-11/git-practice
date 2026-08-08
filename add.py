@@ -1,4 +1,7 @@
-a=4
-b=5
-c=a+b
-d=a
+function multiply(a, b) {
+    return a * b;
+}
+
+function divide(a, b) {
+    return a / b;
+}
